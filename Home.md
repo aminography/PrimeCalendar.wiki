@@ -15,7 +15,7 @@ Here
     <td>void</td>
   </tr>
   <tr>
-    <td colspan="2"><i>Adds or subtracts the specified amount of time to the given calendar field, based on the calendar's rules .</i></td>
+    <td colspan="2"><i>Adds or subtracts the specified amount of time to the given calendar field, based on the calendar's rules.</i></td>
   </tr>
   
   <tr>
