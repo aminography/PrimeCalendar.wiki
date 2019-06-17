@@ -281,3 +281,158 @@ All implemented methods in calendars:
   </tr>  
   
 </table>
+
+Fields:
+
+<table>
+
+  <tr>
+    <td><b>Field</b></td>
+    <td><b>Type</b></td>
+  </tr>
+  
+  <tr>
+    <td><b>• ERA</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the era, e.g., AD or BC in the Julian calendar.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• YEAR</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the year.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• MONTH</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the month.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• WEEK_OF_YEAR</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the week number within the current year.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• WEEK_OF_MONTH</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the week number within the current month.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DATE</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the day of the month.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DAY_OF_MONTH</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the day of the month.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DAY_OF_YEAR</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the day number within the current year.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DAY_OF_WEEK</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the day of the week.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DAY_OF_WEEK_IN_MONTH</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the ordinal number of the day of the week within the current month.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• AM_PM</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating whether the HOUR is before or after noon.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• HOUR</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the hour of the morning or afternoon.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• HOUR_OF_DAY</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the hour of the day.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• MINUTE</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the minute within the hour.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• SECOND</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the second within the minute.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• MILLISECOND</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the millisecond within the second.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• ZONE_OFFSET</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the raw offset from GMT in milliseconds.</i></td>
+  </tr>
+  
+  <tr>
+    <td><b>• DST_OFFSET</b></td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Field number for get and set indicating the daylight saving offset in milliseconds.</i></td>
+  </tr>
+  
+</table>
