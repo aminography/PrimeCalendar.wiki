@@ -292,7 +292,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• ERA</b></td>
+    <td><b>• </b>Calendar.<b>ERA</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -300,7 +300,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• YEAR</b></td>
+    <td><b>• </b>Calendar.<b>YEAR</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -308,7 +308,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• MONTH</b></td>
+    <td><b>• </b>Calendar.<b>MONTH</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -316,7 +316,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• WEEK_OF_YEAR</b></td>
+    <td><b>• </b>Calendar.<b>WEEK_OF_YEAR</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -324,7 +324,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• WEEK_OF_MONTH</b></td>
+    <td><b>• </b>Calendar.<b>WEEK_OF_MONTH</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -332,7 +332,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DATE</b></td>
+    <td><b>• </b>Calendar.<b>DATE</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -340,7 +340,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DAY_OF_MONTH</b></td>
+    <td><b>• </b>Calendar.<b>DAY_OF_MONTH</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -348,7 +348,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DAY_OF_YEAR</b></td>
+    <td><b>• </b>Calendar.<b>DAY_OF_YEAR</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -356,7 +356,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DAY_OF_WEEK</b></td>
+    <td><b>• </b>Calendar.<b>DAY_OF_WEEK</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -364,7 +364,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DAY_OF_WEEK_IN_MONTH</b></td>
+    <td><b>• </b>Calendar.<b>DAY_OF_WEEK_IN_MONTH</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -372,7 +372,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• AM_PM</b></td>
+    <td><b>• </b>Calendar.<b>AM_PM</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -380,7 +380,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• HOUR</b></td>
+    <td><b>• </b>Calendar.<b>HOUR</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -388,7 +388,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• HOUR_OF_DAY</b></td>
+    <td><b>• </b>Calendar.<b>HOUR_OF_DAY</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -396,7 +396,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• MINUTE</b></td>
+    <td><b>• </b>Calendar.<b>MINUTE</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -404,7 +404,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• SECOND</b></td>
+    <td><b>• </b>Calendar.<b>SECOND</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -412,7 +412,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• MILLISECOND</b></td>
+    <td><b>• </b>Calendar.<b>MILLISECOND</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -420,7 +420,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• ZONE_OFFSET</b></td>
+    <td><b>• </b>Calendar.<b>ZONE_OFFSET</b></td>
     <td>int</td>
   </tr>
   <tr>
@@ -428,7 +428,7 @@ Fields:
   </tr>
   
   <tr>
-    <td><b>• DST_OFFSET</b></td>
+    <td><b>• </b>Calendar.<b>DST_OFFSET</b></td>
     <td>int</td>
   </tr>
   <tr>
