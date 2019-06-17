@@ -1,5 +1,6 @@
 All implemented methods in calendars:
 
+# Methods:
 
 <table>
 
@@ -282,7 +283,9 @@ All implemented methods in calendars:
   
 </table>
 
-Fields:
+</hr>
+
+# Fields:
 
 <table>
 
