@@ -1,5 +1,7 @@
 All implemented methods and fields in calendars:
 
+<br/>
+
 # Methods
 Here
 
@@ -283,6 +285,8 @@ Here
   </tr>  
   
 </table>
+
+<br/>
 
 # Fields
 Here
