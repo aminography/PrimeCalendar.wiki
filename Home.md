@@ -1,9 +1,8 @@
-All implemented methods and fields in calendars:
+All implemented methods and fields in `PrimeCalendar`:
 
 <br/>
 
 # Methods
-Here
 
 <table>
 
@@ -289,7 +288,6 @@ Here
 <br/>
 
 # Fields
-Here
 
 <table>
 
